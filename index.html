@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Marico Limited - Expiry & USP Calculator</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Marico Limited</h1>
+      <h2>Expiry & USP Calculator</h2>
+    </header>
+
+    <section class="inputs">
+      <h3>Inputs</h3>
+
+      <label>Manufacturing Date</label>
+      <input type="date" id="mfgDate">
+
+      <label>Days to Add</label>
+      <input type="number" id="days" placeholder="e.g. 274">
+
+      <label>MRP (₹)</label>
+      <input type="number" id="mrp" placeholder="e.g. 97">
+
+      <label>Grammage (gm)</label>
+      <input type="number" id="gram" placeholder="e.g. 175">
+
+      <button onclick="calculate()">Calculate</button>
+    </section>
+
+    <section class="output" id="output" style="display:none;">
+      <p><strong>Expiry Date:</strong> <span id="expiry"></span></p>
+      <p><strong>USP:</strong> ₹<span id="usp"></span> per gram</p>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
